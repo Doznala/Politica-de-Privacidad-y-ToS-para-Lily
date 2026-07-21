@@ -1,0 +1,39 @@
+============================================================
+POLÍTICA DE PRIVACIDAD PARA LILY
+============================================================
+
+1. Datos que recopilamos
+El bot "Lily" solo recopila la información estrictamente necesaria para su correcto funcionamiento. Esto incluye:
+- IDs de usuario de Discord.
+- IDs de servidores (guilds) y canales de Discord donde se utiliza el bot.
+[Opcional: Si tu bot guarda algo más, como configuraciones de economía o niveles, añádelo aquí].
+
+No recopilamos contraseñas, correos electrónicos ni información financiera.
+
+2. Cómo utilizamos la información
+Los datos recopilados se utilizan únicamente para procesar los comandos del bot, gestionar configuraciones personalizadas dentro de los servidores y mantener la estabilidad del servicio. No vendemos ni compartimos esta información con terceros.
+
+3. Almacenamiento y Seguridad
+Los datos se almacenan de forma segura y solo son accesibles por el equipo de desarrollo de la aplicación.
+
+4. Eliminación de datos
+Cualquier usuario o administrador de un servidor puede solicitar la eliminación completa de sus datos almacenados. Para ello, puede ponerse en contacto con el desarrollador principal a través de Discord (Usuario: [Añade tu usuario de Discord aquí, ej: @doznala]) o simplemente expulsando al bot del servidor.
+
+
+============================================================
+TÉRMINOS Y CONDICIONES DEL SERVICIO PARA LILY
+============================================================
+
+1. Aceptación de los términos
+Al añadir el bot "Lily" a tu servidor o interactuar con él, aceptas cumplir de manera automática con estos Términos de Servicio y con las Directivas de la Comunidad de Discord.
+
+2. Uso permitido
+Te comprometes a utilizar el bot de manera legítima. Está estrictamente prohibido:
+- Utilizar el bot para acosar, enviar spam o infringir las normas de Discord.
+- Intentar explotar fallos (bugs), realizar ataques informáticos o abusar de las funciones del bot de forma maliciosa.
+
+3. Modificaciones y Suspensión del servicio
+El equipo de desarrollo se reserva el derecho de modificar el bot, interrumpir temporalmente su servicio por mantenimiento o banear de su uso a usuarios o servidores que violen estos términos, sin previo aviso.
+
+4. Limitación de responsabilidad
+El bot "Lily" se proporciona "tal cual", sin garantías de ningún tipo. No nos hacemos responsables de pérdidas de datos, fallos en el sistema o inconvenientes causados por el uso de la aplicación.
